@@ -1,0 +1,48 @@
+{
+  "dataset": "offline synthetic Vietnamese sample",
+  "query_count": 100,
+  "retrieval": {
+    "recall_at_k": {
+      "1": 1.0,
+      "5": 1.0,
+      "10": 1.0
+    },
+    "mrr": 1.0,
+    "ndcg_at_10": 1.0
+  },
+  "duplicate": {
+    "groups": [
+      [
+        "ao-do-01",
+        "ao-do-02"
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 1.0,
+    "note": "one known exact-content duplicate pair in sample"
+  },
+  "coverage": {
+    "categories": [
+      "ao",
+      "giay",
+      "mu",
+      "tui"
+    ],
+    "count": 4
+  },
+  "latency_ms": {
+    "p50": 0.027458999999993572,
+    "p95": 0.029333000000006382
+  },
+  "index": {
+    "vectors": 10,
+    "dimensions": 256,
+    "bytes": 10368
+  },
+  "model_variants": {
+    "feature_hash_256": {
+      "mrr": 1.0
+    },
+    "openclip": "not measured; optional dependency/model weights intentionally not downloaded"
+  }
+}

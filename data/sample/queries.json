@@ -1,0 +1,602 @@
+[
+  {
+    "query_id": "q-001",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-002",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-003",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-004",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-005",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-006",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-007",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-008",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-009",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-010",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-011",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-012",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-013",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-014",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-015",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-016",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-017",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-018",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-019",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-020",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-021",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-022",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-023",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-024",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-025",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-026",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-027",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-028",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-029",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-030",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-031",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-032",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-033",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-034",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-035",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-036",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-037",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-038",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-039",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-040",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-041",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-042",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-043",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-044",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-045",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-046",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-047",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-048",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-049",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-050",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-051",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-052",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-053",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-054",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-055",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-056",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-057",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-058",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-059",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-060",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-061",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-062",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-063",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-064",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-065",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-066",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-067",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-068",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-069",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-070",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-071",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-072",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-073",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-074",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-075",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-076",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-077",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-078",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-079",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-080",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-081",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-082",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-083",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-084",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-085",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-086",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-087",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-088",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-089",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-090",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-091",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-092",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-093",
+    "query": "giày sneaker đen đế trắng",
+    "relevant_product_id": "giay-den-01",
+    "category": "giay"
+  },
+  {
+    "query_id": "q-094",
+    "query": "túi xách da nâu công sở",
+    "relevant_product_id": "tui-nau-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-095",
+    "query": "túi tote đen vải canvas",
+    "relevant_product_id": "tui-den-01",
+    "category": "tui"
+  },
+  {
+    "query_id": "q-096",
+    "query": "mũ lưỡi trai màu vàng",
+    "relevant_product_id": "mu-vang-01",
+    "category": "mu"
+  },
+  {
+    "query_id": "q-097",
+    "query": "áo đỏ cotton cổ tròn",
+    "relevant_product_id": "ao-do-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-098",
+    "query": "áo sơ mi trắng tay dài",
+    "relevant_product_id": "ao-trang-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-099",
+    "query": "áo khoác đen chống nắng",
+    "relevant_product_id": "ao-den-01",
+    "category": "ao"
+  },
+  {
+    "query_id": "q-100",
+    "query": "giày chạy bộ xanh nhẹ",
+    "relevant_product_id": "giay-xanh-01",
+    "category": "giay"
+  }
+]

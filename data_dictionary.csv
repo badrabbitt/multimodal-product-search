@@ -1,0 +1,6 @@
+field,type,required,description
+product_id,string,yes,stable unique catalog identifier
+title,string,yes,display title
+category,string,yes,metadata filtering key
+image_path,string,no,relative validated image path
+description_vi,string,yes,Vietnamese retrieval text

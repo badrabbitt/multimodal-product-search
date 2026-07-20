@@ -1,0 +1,10 @@
+{
+  "run_date": "2026-07-20",
+  "git_sha": null,
+  "seed": null,
+  "runtime": "Python 3.9",
+  "device": "CPU",
+  "config": {"embedder": "DeterministicEmbedder", "dimensions": 256, "index": "NumPy persisted cosine"},
+  "data": {"catalog_records": 10, "queries": 100, "source": "synthetic offline sample"},
+  "artifacts": ["artifacts/index/embeddings.npy", "artifacts/index/records.json", "reports/metrics.json"]
+}
